@@ -1,12 +1,12 @@
 # Acme.App
 
-Starter for a new repository created with GitHub's **Use this template**. It is a .NET Aspire app: an ASP.NET Core API, a Vue frontend, Postgres, and a staging deploy to AWS (ECS Fargate, Aurora PostgreSQL, Terraform).
+This is a template for a .NET Aspire app: an ASP.NET Core API, a Vue frontend, Postgres, and a staging deploy to AWS (ECS Fargate, Aurora PostgreSQL, Terraform).
 
-`Acme` and `Acme.App` are placeholders. Rename them before adding product code.
+`Acme` and `Acme.App` are placeholders. Rename them before adding product code!
 
-## Make it yours
+## Making the project yours
 
-Search the repository and replace:
+Find and Replace the following:
 
 | Find | Replace with |
 | --- | --- |
@@ -17,7 +17,7 @@ Search the repository and replace:
 
 Project folders follow the namespace: `Acme.App.Api`, `Acme.App.Data`, `Acme.App.AppHost`, `Acme.App.ServiceDefaults`, and `Acme.App.Tests`. The frontend is `web`.
 
-## Run it locally
+## Running the project locally
 
 Install the Aspire workload if you do not have it: `dotnet workload install aspire`.
 
@@ -31,7 +31,7 @@ dotnet user-secrets set "Jwt:SigningKey" "$(openssl rand -base64 48)" --project 
 
 Building the API writes an OpenAPI document to `web/openapi/acme-api.json`. From `web`, run `npm run gen:api` to regenerate the fetch client.
 
-## Staging on AWS
+## Staging services on AWS
 
 `infrastructure/bootstrap` creates the Terraform state bucket, the `acme-api` and `acme-migrate` ECR repositories, and the GitHub Actions role. Apply it with `github_repo` set to `owner/name`. That value has to match the `sub` claim GitHub Actions sends for the `staging` environment.
 
