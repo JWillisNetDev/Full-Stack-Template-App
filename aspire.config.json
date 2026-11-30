@@ -1,0 +1,8 @@
+{
+  "appHost": {
+    "path": "Acme.App.AppHost/Acme.App.AppHost.csproj"
+  },
+  "features": {
+    "defaultWatchEnable": "true"
+  }
+}

@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Acme.App.Api/Acme.App.Api.csproj" />
+  <Project Path="Acme.App.AppHost/Acme.App.AppHost.csproj" />
+  <Project Path="Acme.App.Data/Acme.App.Data.csproj" />
+  <Project Path="Acme.App.ServiceDefaults/Acme.App.ServiceDefaults.csproj" />
+  <Project Path="Acme.App.Tests/Acme.App.Tests.csproj" />
+</Solution>
